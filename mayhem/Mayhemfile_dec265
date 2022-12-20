@@ -1,0 +1,5 @@
+project: libde265
+target: dec265
+
+cmds:
+  - cmd: /install/bin/dec265 @@
